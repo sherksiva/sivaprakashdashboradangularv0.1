@@ -1,3 +1,6 @@
+For ng issues if you need to bowser tab name changes you have to do manual build/ at that time ng issue came
+Use https://stackoverflow.com/questions/37991556/ng-is-not-recognized-as-an-internal-or-external-command
+
 [![@coreui angular](https://img.shields.io/badge/@coreui%20-angular-lightgrey.svg?style=flat-square)](https://github.com/coreui/angular)
 [![npm-coreui-angular][npm-coreui-angular-badge]][npm-coreui-angular]
 [![npm-coreui-angular][npm-coreui-angular-badge-next]][npm-coreui-angular]
